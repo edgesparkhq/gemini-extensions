@@ -1,6 +1,6 @@
 {
   "name": "edgespark",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Build full-stack apps on EdgeSpark with database, auth, and file storage.",
   "mcpServers": {
     "edgespark-docs": {
